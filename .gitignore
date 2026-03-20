@@ -1,0 +1,21 @@
+# Dataset folders
+food_yolo_dataset/
+food-101/
+
+# Training outputs
+runs/
+
+# Large files / weights
+*.pt
+*.tar.gz
+
+# Pipenv (optional - depends)
+Pipfile.lock
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
