@@ -267,7 +267,7 @@ def test_model(class_names):
     print("\nModel test ho raha hai...")
     model = YOLO(model_path)
 
-    # Val set se ek random image test karo
+    # Set random image
     val_dir = Path(YOLO_DIR) / "val"
     test_imgs = list(val_dir.rglob("*.jpg"))[:10]
 
